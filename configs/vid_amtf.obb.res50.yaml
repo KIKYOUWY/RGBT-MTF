@@ -1,0 +1,7 @@
+_BASE_: "vid_amtf.res50.yaml"
+MODEL:
+  META_ARCHITECTURE: "VIDAMTFOBB"
+  VID_AMTF:
+    BOX_TYPE: "obb"
+    ANGLE_WEIGHT: 1.0
+OUTPUT_DIR: "output/vid_amtf_obb"

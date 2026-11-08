@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision>=0.16
+numpy<2
+pillow
+pycocotools
+fvcore
+iopath
+cloudpickle
+tabulate
+termcolor
+PyYAML
